@@ -1,0 +1,94 @@
+body{
+    font-family: 'Poppins', Arial, sans-serif;
+    background: linear-gradient(to right, #e0f7fa, #ffffff);
+    margin:0;
+    padding:20px;
+}
+
+header{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+h1{
+    font-size:3em;
+    font-weight:600;
+}
+
+section{
+    background:white;
+    padding:20px;
+    margin:20px 0;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.bio{
+    text-align:center;
+    font-size:1.1em;
+}
+
+figure{
+    text-align:center;
+}
+
+img{
+    max-width:250px;
+    border-radius:15px;
+    box-shadow:0 6px 15px rgba(0,0,0,0.2);
+}
+
+#fun-fact{
+    background:#fff3cd;
+    padding:20px;
+    border-radius:10px;
+    margin:20px 0;
+}
+
+a{
+    color:blue;
+    text-decoration:none;
+}
+
+a:hover{
+    color:red;
+    text-decoration:underline;
+}
+
+table{
+    width:60%;
+    border-collapse:collapse;
+}
+
+th, td{
+    border:1px solid #ccc;
+    padding:10px;
+    text-align:center;
+}
+
+th{
+    background:#f2f2f2;
+}
+
+input, textarea{
+    width:60%;
+    padding:8px;
+}
+
+button{
+    padding:10px 15px;
+    background:#0077cc;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#005fa3;
+}
+
+footer{
+    text-align:center;
+    margin-top:40px;
+}
